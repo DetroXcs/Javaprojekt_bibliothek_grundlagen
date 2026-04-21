@@ -10,10 +10,9 @@ public class BiblioNutzer {
 	public BiblioNutzer() {
 	}
 	
-	public BiblioNutzer(String v, String n, int a, String m) {
+	public BiblioNutzer(String v, String n, String m) {
 		this.vorname = v;
 		this.nachname = n;
-		this.ausleiher_id = a;
 		this.email = m;
 	}
 	

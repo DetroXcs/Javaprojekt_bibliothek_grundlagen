@@ -11,6 +11,14 @@ public class BiblioMitarbeiter {
 	public BiblioMitarbeiter() {
 		
 	}
+	
+	public BiblioMitarbeiter(String v, String n, String p, String b) {
+		this.voranme = v;
+		this.nachname = n;
+		this.passwort = p;
+		this.benutzername = b;
+	}
+	
 	public int getId() {
 		return id;
 	}

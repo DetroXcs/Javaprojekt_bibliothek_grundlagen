@@ -4,7 +4,6 @@ public class NutzerBuilder {
 	
 	private String vorname;
 	private String nachname;
-	private int ausleiher_id;
 	private String email;
 	
 	public NutzerBuilder(String v, String n) {
@@ -15,5 +14,8 @@ public class NutzerBuilder {
 	public NutzerBuilder withMail(String m) {
 		this.email = m;
 		return this;
+	}
+	public BiblioNutzer build() {
+		return new BiblioNutzer(vorname,nachname,email);
 	}
 }
